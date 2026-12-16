@@ -97,7 +97,7 @@ export default function SignaturesSection() {
 
           <div className="signatures-end-panel">
             <h2 className="h2-display">
-              Eight more
+              Sixteen more
               <br />
               <span className="serif-italic">waiting.</span>
             </h2>
