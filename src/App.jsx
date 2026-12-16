@@ -6,6 +6,7 @@ import CustomCursor from './components/CustomCursor';
 import Navbar from './components/Navbar';
 import MobileDrawer from './components/MobileDrawer';
 import Footer from './components/Footer';
+import ScrollToTop from './components/ScrollToTop';
 import HomePage from './pages/HomePage';
 import MenuPage from './pages/MenuPage';
 import DishDetailPage from './pages/DishDetailPage';
@@ -14,12 +15,14 @@ import JournalPage from './pages/JournalPage';
 import JournalDetailPage from './pages/JournalDetailPage';
 import GalleryPage from './pages/GalleryPage';
 import ReservePage from './pages/ReservePage';
+import PrivacyPage from './pages/PrivacyPage';
 
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <GridOverlay />
       <GrainOverlay />
       <CustomCursor />
@@ -37,6 +40,8 @@ export default function App() {
         <Route path="/journal/:slug" element={<JournalDetailPage />} />
         <Route path="/gallery" element={<GalleryPage />} />
         <Route path="/reserve" element={<ReservePage />} />
+        <Route path="/privacy" element={<PrivacyPage />} />
+        <Route path="*" element={<HomePage />} />
       </Routes>
       <Footer />
     </BrowserRouter>
