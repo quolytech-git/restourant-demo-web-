@@ -4,11 +4,11 @@ export const METHOD_STEPS = [
   {
     index: '01 / 04',
     numeral: '01',
-    meta: 'CAPUTO FLOUR · VESUVIAN WATER',
+    meta: 'STONE-MILLED FLOUR · DAJT SPRING WATER',
     title: 'Flour, water, salt.',
-    body: 'Stone-milled Caputo flour, Vesuvian spring water and sea salt from Trapani. Nothing we can’t pronounce.',
+    body: 'Stone-milled Caputo & Albanian heritage flour, Dajt mountain spring water and sea salt from Vlorë. Nothing we can’t pronounce.',
     image: ASSETS.methodFlour,
-    alt: 'Hands dusting stone-milled Caputo flour over dough bench',
+    alt: 'Hands dusting stone-milled flour over dough bench',
   },
   {
     index: '02 / 04',
@@ -33,7 +33,7 @@ export const METHOD_STEPS = [
     numeral: '04',
     meta: 'PEEL TO PLATE · UNDER A MINUTE',
     title: 'Straight to you.',
-    body: 'No heat lamps, no waiting. From peel to plate in under a minute, the way Naples intended.',
+    body: 'No heat lamps, no waiting. From peel to plate in under a minute, straight from the hearth in Tirana.',
     image: ASSETS.methodServe,
     alt: 'Fresh Margherita pizza straight from the peel onto wooden board',
   },
@@ -70,42 +70,42 @@ export const STORY_TIMELINE = [
   {
     year: '1962',
     title: 'The oven is built.',
-    copy: 'Lucia and her brother haul volcanic stone from Vesuvius and build the dome by hand. The first pizza costs 50 lire.',
+    copy: 'Lule and her brother haul river stone from Dajt and build the brick dome by hand in Tirana. The first baked pie costs 5 lekë.',
     image: 'https://framerusercontent.com/images/In2NsDpkE5HUpfv4npH7e9rAsc.jpg?scale-down-to=1024&width=1800&height=2700',
   },
   {
     year: '1987',
     title: 'A second pair of hands.',
-    copy: 'Her son Antonio takes over the peel and adds the bianche to the menu. The queue starts reaching the corner.',
+    copy: 'Her son Besnik takes over the peel and introduces white wood-fired pies with mountain cheese. The evening queue reaches the boulevard.',
     image: 'https://framerusercontent.com/images/IH27uPRDywTMSiqy5YJL87ca0.jpg?scale-down-to=1024&width=1800&height=2700',
   },
   {
     year: '2009',
     title: 'The world finds us.',
-    copy: 'A travel writer calls it the best Margherita in Naples. We politely disagree, then quietly frame the article.',
+    copy: 'A travel writer calls it the finest wood-fired crust in the Balkans. We politely disagree, then quietly frame the article by the door.',
     image: 'https://framerusercontent.com/images/vygS71HPJ5Hjl5nXM4qvq304Yw.jpg?scale-down-to=1024&width=1800&height=1200',
   },
   {
     year: 'Today',
     title: 'Still burning.',
-    copy: 'Gennaro, Lucia’s grandson, runs the oven six nights a week. The dough recipe has not changed by a single gram.',
+    copy: 'Gjergj, Lule’s grandson, runs the oven six nights a week on Rruga Mustafa Matohiti. The dough recipe has not changed by a single gram.',
     image: 'https://framerusercontent.com/images/tYviyNzNal5dR1fkZGAIG2ImIYk.jpg?scale-down-to=1024&width=1600&height=2133',
   },
 ];
 
 export const TEAM_MEMBERS = [
   {
-    name: 'Gennaro Esposito',
+    name: 'Gjergj Hoxha',
     role: 'PIZZAIOLO, THIRD GENERATION',
     image: 'https://framerusercontent.com/images/VdVdrx7MPxMWuk4T0ipFJaDOCZQ.jpg?scale-down-to=1024&width=1600&height=2400',
   },
   {
-    name: 'Marta Russo',
+    name: 'Blerina Krasniqi',
     role: 'HEAD OF DOUGH',
     image: 'https://framerusercontent.com/images/K0CMe1h1QOj7sTr9poZdEYrmmIc.jpg?scale-down-to=2048&width=1800&height=2700',
   },
   {
-    name: 'Paolo Bianchi',
+    name: 'Arben Dervishi',
     role: 'MAÎTRE D’ & HOST',
     image: 'https://framerusercontent.com/images/tYviyNzNal5dR1fkZGAIG2ImIYk.jpg?scale-down-to=1024&width=1600&height=2133',
   },
@@ -120,7 +120,7 @@ export const BELIEF_PILLARS = [
   {
     number: '02',
     title: 'Fire',
-    body: 'Oak and beech only, lit at noon, never allowed to fall below 450°. The oven is the chef. We assist.',
+    body: 'Albanian oak and beech only, lit at noon, never allowed to fall below 450°. The oven is the chef. We assist.',
   },
   {
     number: '03',

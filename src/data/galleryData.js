@@ -11,7 +11,7 @@ export const GALLERY_FRAMES = [
   },
   {
     id: 2,
-    caption: 'The oil jar',
+    caption: 'Poçi i Beratit',
     room: 'INGRESSO',
     aspect: 'portrait',
     image:
@@ -31,7 +31,7 @@ export const GALLERY_FRAMES = [
   },
   {
     id: 4,
-    caption: 'Maestro Gennaro',
+    caption: 'Maestro Gjergj',
     room: 'CUCINA',
     aspect: 'portrait',
     image:
@@ -111,7 +111,7 @@ export const GALLERY_FRAMES = [
   },
   {
     id: 12,
-    caption: 'Clay from Vietri',
+    caption: 'Clay from Kruja',
     room: 'CORRIDOIO',
     aspect: 'portrait',
     image:

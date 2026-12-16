@@ -12,7 +12,7 @@ export const RESERVE_FAQS = [
   {
     question: 'Do you host private events?',
     answer:
-      'The back room seats up to twenty-four for birthdays, weddings and long Sunday lunches. Write to ciao@impasto.it and we’ll build a menu with you.',
+      'The back room seats up to twenty-four for birthdays, weddings and long Sunday lunches. Write to ciao@brumi.al and we’ll build a menu with you.',
   },
   {
     question: 'How long can we keep the table?',
