@@ -10,6 +10,8 @@ import HomePage from './pages/HomePage';
 import MenuPage from './pages/MenuPage';
 import DishDetailPage from './pages/DishDetailPage';
 import StoryPage from './pages/StoryPage';
+import JournalPage from './pages/JournalPage';
+import JournalDetailPage from './pages/JournalDetailPage';
 
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -29,6 +31,8 @@ export default function App() {
         <Route path="/menu" element={<MenuPage />} />
         <Route path="/menu/:slug" element={<DishDetailPage />} />
         <Route path="/story" element={<StoryPage />} />
+        <Route path="/journal" element={<JournalPage />} />
+        <Route path="/journal/:slug" element={<JournalDetailPage />} />
       </Routes>
       <Footer />
     </BrowserRouter>
