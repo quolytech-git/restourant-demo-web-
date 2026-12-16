@@ -1,11 +1,12 @@
 import { useState } from 'react';
-import { BrowserRouter } from 'react-router-dom';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import GridOverlay from './components/GridOverlay';
 import GrainOverlay from './components/GrainOverlay';
 import CustomCursor from './components/CustomCursor';
 import Navbar from './components/Navbar';
 import MobileDrawer from './components/MobileDrawer';
 import Footer from './components/Footer';
+import HomePage from './pages/HomePage';
 
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -20,11 +21,9 @@ export default function App() {
         open={mobileMenuOpen}
         onClose={() => setMobileMenuOpen(false)}
       />
-      <main style={{ position: 'relative', zIndex: 2, minHeight: '60vh', padding: '140px 40px' }}>
-        <h1 className="h1-hero">
-          Impasto<span className="serif-italic">°</span>
-        </h1>
-      </main>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+      </Routes>
       <Footer />
     </BrowserRouter>
   );
