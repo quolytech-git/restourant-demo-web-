@@ -80,7 +80,7 @@ export default function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             >
-              (01)&nbsp;&nbsp;PIZZERIA NAPOLETANA — EST. 1962
+              (01)&nbsp;&nbsp;FURRË DRURI SHQIPTARE — EST. 1962
             </motion.p>
             <motion.p
               className="eyebrow hero-eyebrow-mobile"
@@ -88,7 +88,7 @@ export default function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             >
-              (01)&nbsp;&nbsp;NAPOLI — EST. 1962
+              (01)&nbsp;&nbsp;TIRANA — EST. 1962
             </motion.p>
 
             <h1 className="h1-hero hero-title" aria-label="Pizza Beyond Ordinary.">
@@ -235,10 +235,10 @@ export default function HeroSection() {
             — SCROLL TO TASTE
           </motion.span>
           <span className="hero-bottom-bar__center">
-            40.8518° N — 14.2681° E
+            41.3275° N — 19.8187° E
           </span>
           <span className="hero-bottom-bar__right">
-            VIA DEI TRIBUNALI 32, NAPOLI
+            RRUGA MUSTAFA MATOHITI 18, TIRANA
           </span>
         </div>
       </div>

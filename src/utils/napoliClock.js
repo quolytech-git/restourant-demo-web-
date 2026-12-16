@@ -1,6 +1,6 @@
-export function getNapoliStatus(date = new Date()) {
+export function getTiranaStatus(date = new Date()) {
   const formatter = new Intl.DateTimeFormat('en-GB', {
-    timeZone: 'Europe/Rome',
+    timeZone: 'Europe/Tirane',
     weekday: 'short',
     hour: '2-digit',
     minute: '2-digit',

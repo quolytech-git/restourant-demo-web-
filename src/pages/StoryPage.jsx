@@ -10,13 +10,13 @@ import './StoryPage.css';
 
 const STORY_QUOTE_SEGMENTS = [
   { text: 'In 1962' },
-  { text: 'Nonna Lucia', italic: true },
+  { text: 'Nonna Lule', italic: true },
   {
-    text: 'borrowed money from every cousin she had, bought a broken oven on Via dei Tribunali and rebuilt it',
+    text: 'borrowed money from every cousin she had, built a stone hearth on Rruga Mustafa Matohiti in Tirana and shaped it',
   },
   { text: 'brick by brick.', italic: true },
   {
-    text: 'Sixty-four years later the same dome is still burning, and her grandson still shapes every pizza by hand.',
+    text: 'Sixty-four years later the same dome is still burning, and her grandson still stretches every dough by hand.',
   },
 ];
 
@@ -25,7 +25,7 @@ export default function StoryPage() {
     <main className="story-page">
       <header className="story-hero">
         <div className="story-hero__copy">
-          <p className="eyebrow">(STORY)&nbsp;&nbsp;VIA DEI TRIBUNALI, SINCE 1962</p>
+          <p className="eyebrow">(STORY)&nbsp;&nbsp;RRUGA MUSTAFA MATOHITI, SINCE 1962</p>
           <h1 className="h1-hero">
             Three generations,
             <br />
@@ -41,7 +41,7 @@ export default function StoryPage() {
         >
           <img
             src={ASSETS.storyHeroOven}
-            alt="Oak logs burning inside the Impasto dome"
+            alt="Oak logs burning inside the Brumi dome"
           />
         </motion.div>
       </header>

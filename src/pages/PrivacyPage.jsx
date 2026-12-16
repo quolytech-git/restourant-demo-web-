@@ -42,10 +42,10 @@ export default function PrivacyPage() {
           </h2>
           <p className="body-copy">
             Write to{' '}
-            <a href="mailto:ciao@impasto.it" style={{ color: 'var(--accent-amber)' }}>
-              ciao@impasto.it
+            <a href="mailto:ciao@brumi.al" style={{ color: 'var(--accent-amber)' }}>
+              ciao@brumi.al
             </a>{' '}
-            or visit us in person at Via dei Tribunali 32, 80138 Napoli.
+            or visit us in person at Rruga Mustafa Matohiti 18, 1001 Tirana, Shqipëri.
           </p>
         </section>
       </div>

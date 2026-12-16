@@ -40,7 +40,7 @@ export default function CircularSeal({ rotate, size = 148 }) {
             textLength={circumference}
             lengthAdjust="spacing"
           >
-            IMPASTO · DAL 1962 · NAPOLI · FUOCO ·&nbsp;
+            BRUMI · NGA 1962 · TIRANA · ZJARR ·&nbsp;
           </textPath>
         </text>
         <circle cx="100" cy="100" r="5" fill="#E2AE78" />

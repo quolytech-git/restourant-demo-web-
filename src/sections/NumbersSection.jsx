@@ -33,14 +33,14 @@ export default function NumbersSection() {
             <div className="numbers-arch">
               <img
                 src={ASSETS.clayJar}
-                alt="La Giara clay olive oil jar since 1962"
+                alt="Poçi i Beratit clay olive oil jar since 1962"
                 loading="lazy"
               />
             </div>
           </div>
           <p className="numbers-caption">
-            Fig. 01 — La Giara, the clay jar that has held our olive oil since
-            1962
+            Fig. 01 — Poçi i Beratit, the clay jar that has held our olive oil
+            since 1962
           </p>
         </div>
 

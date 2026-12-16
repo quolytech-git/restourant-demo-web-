@@ -39,7 +39,7 @@ export default function RoomSection() {
         >
           <motion.img
             src={ASSETS.roomDining}
-            alt="Candlelit long dining table inside Impasto"
+            alt="Candlelit long dining table inside Brumi"
             className="room-portal__img"
             style={{ scale: imgScale }}
             loading="lazy"

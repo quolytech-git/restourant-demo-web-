@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { getNapoliStatus } from '../utils/napoliClock';
+import { getTiranaStatus } from '../utils/napoliClock';
 import PillButton from './PillButton';
 import './MobileDrawer.css';
 
@@ -15,11 +15,11 @@ const DRAWER_LINKS = [
 
 export default function MobileDrawer({ open, onClose }) {
   const { pathname } = useLocation();
-  const [clock, setClock] = useState(() => getNapoliStatus());
+  const [clock, setClock] = useState(() => getTiranaStatus());
 
   useEffect(() => {
     if (!open) return;
-    setClock(getNapoliStatus());
+    setClock(getTiranaStatus());
 
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
@@ -50,7 +50,7 @@ export default function MobileDrawer({ open, onClose }) {
         >
           <div className="mobile-drawer__header">
             <Link to="/" className="mobile-drawer__brand" onClick={onClose}>
-              Impasto°
+              Brumi°
             </Link>
             <button
               type="button"
@@ -94,7 +94,7 @@ export default function MobileDrawer({ open, onClose }) {
 
           <div className="mobile-drawer__footer">
             <div className="mobile-drawer__clock">
-              <span>NAPOLI / {clock.time}</span>
+              <span>TIRANA / {clock.time}</span>
               <span className="mobile-drawer__status">
                 <span
                   className={`napoli-clock__dot ${

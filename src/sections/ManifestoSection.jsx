@@ -40,7 +40,7 @@ export default function ManifestoSection() {
 
       <div className="manifesto__footer">
         <div className="manifesto__attribution">
-          <span className="manifesto__author">Gennaro Esposito</span>
+          <span className="manifesto__author">Gjergj Hoxha</span>
           <span className="eyebrow-muted">THIRD-GENERATION PIZZAIOLO</span>
         </div>
 

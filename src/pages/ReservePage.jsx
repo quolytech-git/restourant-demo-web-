@@ -52,14 +52,14 @@ export default function ReservePage() {
             <div className="reserve-detail">
               <span className="eyebrow">ADDRESS</span>
               <a
-                href="https://maps.google.com/?q=Via+dei+Tribunali+32+Napoli"
+                href="https://maps.google.com/?q=Rruga+Mustafa+Matohiti+18+Tirana"
                 target="_blank"
                 rel="noreferrer"
                 className="reserve-detail__line"
               >
-                Via dei Tribunali 32
+                Rruga Mustafa Matohiti 18
               </a>
-              <span className="reserve-detail__sub">80138 Napoli</span>
+              <span className="reserve-detail__sub">1001 Tirana, Shqipëri</span>
             </div>
 
             <div className="reserve-detail">
@@ -72,8 +72,8 @@ export default function ReservePage() {
 
             <div className="reserve-detail">
               <span className="eyebrow">PHONE</span>
-              <a href="tel:+390810000000" className="reserve-detail__line">
-                +39 081 000 0000
+              <a href="tel:+35542200000" className="reserve-detail__line">
+                +355 4 220 0000
               </a>
               <span className="reserve-detail__sub">Calls 15:00 – 18:00</span>
             </div>
@@ -82,10 +82,10 @@ export default function ReservePage() {
               <span className="eyebrow">GROUPS</span>
               <span className="reserve-detail__line">Nine or more?</span>
               <a
-                href="mailto:ciao@impasto.it"
+                href="mailto:ciao@brumi.al"
                 className="reserve-detail__sub"
               >
-                ciao@impasto.it
+                ciao@brumi.al
               </a>
             </div>
           </div>
@@ -98,9 +98,9 @@ export default function ReservePage() {
             <div className="reserve-success">
               <p className="eyebrow">REQUEST RECEIVED</p>
               <p className="body-copy">
-                Grazie, {form.name || 'amico'}. We’ve noted your request for{' '}
+                Grazie, {form.name || 'mik'}. We’ve noted your request for{' '}
                 {form.guests} at {form.time}
-                {form.date ? ` on ${form.date}` : ''}. Paolo will confirm by
+                {form.date ? ` on ${form.date}` : ''}. Arben will confirm by
                 email at {form.email} within the hour.
               </p>
               <div>
@@ -120,7 +120,7 @@ export default function ReservePage() {
                   type="text"
                   required
                   className="reserve-field__input"
-                  placeholder="Giulia Romano"
+                  placeholder="Arta Berisha"
                   value={form.name}
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, name: e.target.value }))
@@ -197,7 +197,7 @@ export default function ReservePage() {
                   <input
                     type="tel"
                     className="reserve-field__input"
-                    placeholder="+39 ..."
+                    placeholder="+355 ..."
                     value={form.phone}
                     onChange={(e) =>
                       setForm((prev) => ({ ...prev, phone: e.target.value }))
@@ -304,7 +304,7 @@ export default function ReservePage() {
             The back room is yours <span className="serif-italic">for the night.</span>
           </h2>
           <PillButton
-            href="mailto:ciao@impasto.it?subject=Private%20dining"
+            href="mailto:ciao@brumi.al?subject=Private%20dining"
             variant="solid"
           >
             PLAN AN EVENT

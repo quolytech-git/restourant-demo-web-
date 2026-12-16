@@ -4,7 +4,7 @@ import { ASSETS } from '../data/assets';
 import PillButton from '../components/PillButton';
 import './ReserveSection.css';
 
-const MARQUEE_PHRASE = 'Prenota  ·  Reserve  ·  Réserver  ·  Reservar  ·  ';
+const MARQUEE_PHRASE = 'Rezervo  ·  Reserve  ·  Prenota  ·  Réserver  ·  ';
 
 export default function ReserveSection() {
   const sectionRef = useRef(null);
@@ -24,7 +24,7 @@ export default function ReserveSection() {
       aria-label="Reserve a table"
     >
       <div className="reserve-cta__header">
-        <p className="eyebrow">(08)&nbsp;&nbsp;TONIGHT AT IMPASTO</p>
+        <p className="eyebrow">(08)&nbsp;&nbsp;TONIGHT AT BRUMI</p>
         <h2 className="h2-display">
           Your table
           <br />

@@ -20,7 +20,7 @@ export default function MenuPage() {
     <main className="menu-page">
       <header className="menu-hero">
         <div className="menu-hero__left">
-          <p className="eyebrow">(MENU)&nbsp;&nbsp;VIA DEI TRIBUNALI, NAPOLI</p>
+          <p className="eyebrow">(MENU)&nbsp;&nbsp;RRUGA MUSTAFA MATOHITI, TIRANA</p>
           <h1 className="h1-hero">
             The <span className="serif-italic">menu.</span>
           </h1>

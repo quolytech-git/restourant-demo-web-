@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { getNapoliStatus } from '../utils/napoliClock';
+import { getTiranaStatus } from '../utils/napoliClock';
 import PillButton from './PillButton';
 import './Navbar.css';
 
@@ -14,11 +14,11 @@ const NAV_ITEMS = [
 
 export default function Navbar({ onOpenMobileMenu }) {
   const { pathname } = useLocation();
-  const [clock, setClock] = useState(() => getNapoliStatus());
+  const [clock, setClock] = useState(() => getTiranaStatus());
 
   useEffect(() => {
     const id = setInterval(() => {
-      setClock(getNapoliStatus());
+      setClock(getTiranaStatus());
     }, 15000);
     return () => clearInterval(id);
   }, []);
@@ -26,8 +26,8 @@ export default function Navbar({ onOpenMobileMenu }) {
   return (
     <header className="navbar">
       <div className="navbar__left">
-        <Link to="/" className="navbar__brand" aria-label="Impasto home">
-          Impasto°
+        <Link to="/" className="navbar__brand" aria-label="Brumi home">
+          Brumi°
         </Link>
 
         <nav aria-label="Primary navigation">
@@ -53,9 +53,9 @@ export default function Navbar({ onOpenMobileMenu }) {
       <div className="navbar__right">
         <div
           className="napoli-clock"
-          aria-label={`Napoli local time ${clock.time}, ${clock.isOpen ? 'Open' : 'Closed'}`}
+          aria-label={`Tirana local time ${clock.time}, ${clock.isOpen ? 'Open' : 'Closed'}`}
         >
-          <span className="napoli-clock__top">NAPOLI / {clock.time}</span>
+          <span className="napoli-clock__top">TIRANA / {clock.time}</span>
           <span className="napoli-clock__status">
             <span
               className={`napoli-clock__dot ${
