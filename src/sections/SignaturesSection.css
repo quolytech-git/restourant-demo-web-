@@ -1,0 +1,170 @@
+.signatures-section {
+  position: relative;
+  z-index: 2;
+  height: 360vh;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.signatures-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.signatures-track {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+  will-change: transform;
+}
+
+.signatures-intro-panel {
+  width: min(560px, 44vw);
+  flex-shrink: 0;
+  padding: calc(var(--nav-height) + 32px) 56px 56px var(--gutter-desktop);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 28px;
+}
+
+.signatures-intro-panel__title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(42px, 4.6vw, 72px);
+  line-height: 0.96;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  margin: 0;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+}
+
+.signatures-intro-panel__copy {
+  max-width: 360px;
+}
+
+.signatures-card {
+  width: min(460px, 34vw);
+  min-width: 360px;
+  flex-shrink: 0;
+  border-left: 1px solid var(--border-hairline);
+  padding: calc(var(--nav-height) + 28px) 40px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: background-color 0.35s ease;
+}
+
+.signatures-card:hover {
+  background: var(--tint-subtle);
+}
+
+.signatures-card__top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.signatures-card__num {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: var(--accent-amber);
+}
+
+.signatures-card__price {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  color: var(--text-primary);
+}
+
+.signatures-card__media {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 0;
+}
+
+.signatures-card__media img {
+  width: min(320px, 24vw);
+  min-width: 240px;
+  aspect-ratio: 1;
+  object-fit: contain;
+  filter: drop-shadow(0 24px 36px rgba(0, 0, 0, 0.55));
+  transition: transform 0.65s var(--ease-editorial);
+}
+
+.signatures-card:hover .signatures-card__media img {
+  transform: scale(1.06) rotate(4deg);
+}
+
+.signatures-card__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.signatures-end-panel {
+  width: min(480px, 38vw);
+  min-width: 340px;
+  flex-shrink: 0;
+  border-left: 1px solid var(--border-hairline);
+  padding: calc(var(--nav-height) + 32px) var(--gutter-desktop) 56px 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+@media (max-width: 809px) {
+  .signatures-section {
+    height: auto;
+    padding: 80px 0 64px;
+  }
+
+  .signatures-sticky {
+    position: static;
+    height: auto;
+    overflow: visible;
+  }
+
+  .signatures-track {
+    flex-direction: column;
+    transform: none !important;
+    width: 100%;
+  }
+
+  .signatures-intro-panel {
+    width: 100%;
+    padding: 0 var(--gutter-mobile) 40px;
+  }
+
+  .signatures-card {
+    width: 100%;
+    min-width: 0;
+    border-left: none;
+    border-top: 1px solid var(--border-hairline);
+    padding: 36px var(--gutter-mobile);
+    gap: 24px;
+  }
+
+  .signatures-card__media img {
+    width: 230px;
+    min-width: 0;
+  }
+
+  .signatures-end-panel {
+    width: 100%;
+    min-width: 0;
+    border-left: none;
+    border-top: 1px solid var(--border-hairline);
+    padding: 48px var(--gutter-mobile) 16px;
+  }
+}

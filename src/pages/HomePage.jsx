@@ -1,6 +1,7 @@
 import HeroSection from '../sections/HeroSection';
 import ManifestoSection from '../sections/ManifestoSection';
 import MethodSection from '../sections/MethodSection';
+import SignaturesSection from '../sections/SignaturesSection';
 
 export default function HomePage() {
   return (
@@ -8,6 +9,7 @@ export default function HomePage() {
       <HeroSection />
       <ManifestoSection />
       <MethodSection />
+      <SignaturesSection />
     </main>
   );
 }
