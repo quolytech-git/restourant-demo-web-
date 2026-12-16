@@ -1,0 +1,120 @@
+.room-section {
+  position: relative;
+  z-index: 2;
+  height: 220vh;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.room-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.room-portal {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: width, height, border-radius;
+}
+
+.room-portal__img {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  max-width: none;
+  flex-shrink: 0;
+  will-change: transform;
+}
+
+.room-portal__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(10, 7, 5, 0.85) 0%,
+    rgba(10, 7, 5, 0.25) 45%,
+    rgba(10, 7, 5, 0.2) 100%
+  );
+  pointer-events: none;
+}
+
+.room-split-headline {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--gutter-desktop);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.room-split-headline__word {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(38px, 6vw, 88px);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  white-space: nowrap;
+}
+
+.room-overlay-bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 4;
+  padding: 0 var(--gutter-desktop) 44px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.room-overlay-bottom__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 520px;
+}
+
+.room-overlay-bottom__text {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(24px, 2.5vw, 36px);
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+@media (max-width: 809px) {
+  .room-section {
+    height: 170vh;
+  }
+
+  .room-split-headline {
+    padding: 0 var(--gutter-mobile);
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: calc(var(--nav-height-mobile) + 40px);
+    padding-bottom: 180px;
+  }
+
+  .room-overlay-bottom {
+    padding: 0 var(--gutter-mobile) 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+}
