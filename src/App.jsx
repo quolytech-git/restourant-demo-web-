@@ -7,6 +7,7 @@ import Navbar from './components/Navbar';
 import MobileDrawer from './components/MobileDrawer';
 import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
+import MenuPage from './pages/MenuPage';
 
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -23,6 +24,7 @@ export default function App() {
       />
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/menu" element={<MenuPage />} />
       </Routes>
       <Footer />
     </BrowserRouter>
