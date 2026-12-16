@@ -4,6 +4,7 @@ import MethodSection from '../sections/MethodSection';
 import SignaturesSection from '../sections/SignaturesSection';
 import RoomSection from '../sections/RoomSection';
 import NumbersSection from '../sections/NumbersSection';
+import JournalPreviewSection from '../sections/JournalPreviewSection';
 
 export default function HomePage() {
   return (
@@ -14,6 +15,7 @@ export default function HomePage() {
       <SignaturesSection />
       <RoomSection />
       <NumbersSection />
+      <JournalPreviewSection />
     </main>
   );
 }
