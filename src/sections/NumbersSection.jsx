@@ -6,7 +6,11 @@ import './NumbersSection.css';
 
 function AnimatedCounter({ target }) {
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: '-80px' });
+  const inView = useInView(ref, {
+    once: true,
+    margin: '0px 0px -30px 0px',
+    amount: 'some',
+  });
   const [value, setValue] = useState(0);
 
   useEffect(() => {
@@ -19,7 +23,11 @@ function AnimatedCounter({ target }) {
     return () => controls.stop();
   }, [inView, target]);
 
-  return <span ref={ref}>{value}</span>;
+  return (
+    <span ref={ref} style={{ display: 'inline-block', minWidth: '1ch' }}>
+      {value}
+    </span>
+  );
 }
 
 export default function NumbersSection() {
