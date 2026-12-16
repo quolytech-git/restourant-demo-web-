@@ -1,0 +1,32 @@
+:root {
+  /* Palette */
+  --bg-canvas: #0a0705;
+  --bg-surface: #16110d;
+  --text-primary: #f4e9da;
+  --text-secondary: rgba(244, 233, 218, 0.62);
+  --text-tertiary: rgba(244, 233, 218, 0.28);
+  --border-hairline: rgba(244, 233, 218, 0.14);
+  --border-grid: rgba(244, 233, 218, 0.065);
+  --tint-subtle: rgba(244, 233, 218, 0.043);
+  --accent-amber: #e2ae78;
+  --accent-amber-glow: rgba(226, 174, 120, 0.18);
+  --overlay-dark: rgba(10, 7, 5, 0.86);
+  --scrim-deep: rgba(10, 7, 5, 0.92);
+  --shadow-soft: rgba(10, 7, 5, 0.4);
+  --status-open: #7aa862;
+  --status-closed: #b04030;
+
+  /* Typography */
+  --font-serif: 'Bodoni Moda', Georgia, serif;
+  --font-sans: 'Switzer', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Layout */
+  --gutter-desktop: 40px;
+  --gutter-mobile: 20px;
+  --nav-height: 96px;
+  --nav-height-mobile: 72px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-framer: cubic-bezier(0.44, 0, 0.56, 1);
+}
