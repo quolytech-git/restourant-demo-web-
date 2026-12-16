@@ -185,6 +185,17 @@
   }
 
   .lightbox__close {
+    top: 20px;
     right: var(--gutter-mobile);
+  }
+
+  .lightbox__figure img {
+    max-height: 64vh;
+  }
+
+  .lightbox__bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
   }
 }

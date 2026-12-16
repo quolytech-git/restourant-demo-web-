@@ -253,24 +253,55 @@
 
 @media (max-width: 809px) {
   .dish-page {
-    padding: calc(var(--nav-height-mobile) + 24px) var(--gutter-mobile) 88px;
+    padding: calc(var(--nav-height-mobile) + 24px) var(--gutter-mobile) 80px;
+  }
+
+  .dish-hero {
+    min-height: auto;
+    gap: 24px;
+    padding-bottom: 36px;
+  }
+
+  .dish-hero__title {
+    font-size: clamp(38px, 11vw, 56px);
   }
 
   .dish-hero__visual {
-    margin-top: -12px;
+    width: min(300px, 76vw);
+    margin-top: 8px;
   }
 
   .dish-hero__bottom {
     grid-template-columns: 1fr;
     text-align: center;
-    gap: 12px;
+    gap: 10px;
   }
 
   .dish-hero__price {
     text-align: center;
   }
 
+  .dish-details-split {
+    padding: 56px 0;
+  }
+
+  .dish-editorial-photo {
+    margin-bottom: 64px;
+  }
+
   .dish-related__grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .dish-spec-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .dish-spec-row__val {
+    text-align: left;
   }
 }

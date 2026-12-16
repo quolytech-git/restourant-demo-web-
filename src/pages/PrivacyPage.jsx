@@ -1,10 +1,12 @@
 export default function PrivacyPage() {
   return (
     <main
+      className="container-gutter"
       style={{
         position: 'relative',
         zIndex: 2,
-        padding: 'calc(var(--nav-height) + 72px) var(--gutter-desktop) 140px',
+        paddingTop: 'calc(var(--nav-height) + 72px)',
+        paddingBottom: '120px',
         maxWidth: '920px',
       }}
     >
