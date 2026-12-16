@@ -13,6 +13,7 @@ import StoryPage from './pages/StoryPage';
 import JournalPage from './pages/JournalPage';
 import JournalDetailPage from './pages/JournalDetailPage';
 import GalleryPage from './pages/GalleryPage';
+import ReservePage from './pages/ReservePage';
 
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -35,6 +36,7 @@ export default function App() {
         <Route path="/journal" element={<JournalPage />} />
         <Route path="/journal/:slug" element={<JournalDetailPage />} />
         <Route path="/gallery" element={<GalleryPage />} />
+        <Route path="/reserve" element={<ReservePage />} />
       </Routes>
       <Footer />
     </BrowserRouter>
