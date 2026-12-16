@@ -1,0 +1,25 @@
+.grid-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  padding: 0 var(--gutter-desktop);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-overlay__col {
+  border-left: 1px solid var(--border-grid);
+  height: 100%;
+}
+
+.grid-overlay__col:last-child {
+  border-right: 1px solid var(--border-grid);
+}
+
+@media (max-width: 809px) {
+  .grid-overlay {
+    padding: 0 var(--gutter-mobile);
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

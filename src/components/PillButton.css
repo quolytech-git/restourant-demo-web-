@@ -1,0 +1,79 @@
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 56px;
+  padding: 0 28px;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.3s var(--ease-framer),
+    border-color 0.3s var(--ease-framer),
+    color 0.3s var(--ease-framer),
+    transform 0.3s var(--ease-editorial);
+}
+
+.pill-btn__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  transition: background-color 0.3s var(--ease-framer);
+}
+
+.pill-btn--outline {
+  background: transparent;
+  border: 1px solid var(--text-tertiary);
+  color: var(--text-primary);
+}
+
+.pill-btn--outline .pill-btn__dot {
+  background: var(--accent-amber);
+}
+
+.pill-btn--outline:hover {
+  background: var(--accent-amber);
+  border-color: var(--accent-amber);
+  color: var(--bg-canvas);
+}
+
+.pill-btn--outline:hover .pill-btn__dot {
+  background: var(--bg-canvas);
+}
+
+.pill-btn--solid {
+  background: var(--text-primary);
+  border: 1px solid var(--text-primary);
+  color: var(--bg-canvas);
+}
+
+.pill-btn--solid .pill-btn__dot {
+  background: var(--bg-canvas);
+}
+
+.pill-btn--solid:hover {
+  background: var(--accent-amber);
+  border-color: var(--accent-amber);
+  color: var(--bg-canvas);
+}
+
+.pill-btn--compact {
+  height: 46px;
+  padding: 0 22px;
+}
+
+@media (max-width: 809px) {
+  .pill-btn {
+    height: 50px;
+    padding: 0 24px;
+    font-size: 11px;
+  }
+}
