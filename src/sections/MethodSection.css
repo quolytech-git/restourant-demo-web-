@@ -161,6 +161,15 @@
     box-shadow: none;
   }
 
+  .method-card__numeral {
+    font-size: 64px;
+    margin: 12px 0 4px;
+  }
+
+  .method-card__copy {
+    margin-top: 8px;
+  }
+
   .method-card__arch {
     max-width: 100%;
     aspect-ratio: 4 / 4.6;
