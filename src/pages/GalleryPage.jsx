@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { GALLERY_FRAMES } from '../data/galleryData';
 import PillButton from '../components/PillButton';
@@ -82,70 +83,73 @@ export default function GalleryPage() {
         </PillButton>
       </section>
 
-      <AnimatePresence>
-        {activeFrame && (
-          <motion.div
-            className="lightbox"
-            role="dialog"
-            aria-modal="true"
-            aria-label={activeFrame.caption}
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.25 }}
-            onClick={close}
-          >
-            <button
-              type="button"
-              className="lightbox__close"
+      {createPortal(
+        <AnimatePresence>
+          {activeFrame && (
+            <motion.div
+              className="lightbox"
+              role="dialog"
+              aria-modal="true"
+              aria-label={activeFrame.caption}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.25 }}
               onClick={close}
-              aria-label="Close lightbox"
             >
-              CLOSE ×
-            </button>
+              <button
+                type="button"
+                className="lightbox__close"
+                onClick={close}
+                aria-label="Close lightbox"
+              >
+                CLOSE ×
+              </button>
 
-            <motion.figure
-              className="lightbox__figure"
-              initial={{ scale: 0.96, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.96, opacity: 0 }}
-              transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-              onClick={(e) => e.stopPropagation()}
-            >
-              <img src={activeFrame.fullImage} alt={activeFrame.caption} />
-              <figcaption className="lightbox__bar">
-                <div>
-                  <span className="gallery-frame__caption">
-                    {activeFrame.caption}
-                  </span>
-                  <span
-                    className="gallery-frame__room"
-                    style={{ marginLeft: '16px' }}
-                  >
-                    {activeFrame.room}
-                  </span>
-                </div>
-                <div className="lightbox__nav">
-                  <button
-                    type="button"
-                    className="lightbox__btn"
-                    onClick={prev}
-                  >
-                    ← PREV
-                  </button>
-                  <button
-                    type="button"
-                    className="lightbox__btn"
-                    onClick={next}
-                  >
-                    NEXT →
-                  </button>
-                </div>
-              </figcaption>
-            </motion.figure>
-          </motion.div>
-        )}
-      </AnimatePresence>
+              <motion.figure
+                className="lightbox__figure"
+                initial={{ scale: 0.96, opacity: 0 }}
+                animate={{ scale: 1, opacity: 1 }}
+                exit={{ scale: 0.96, opacity: 0 }}
+                transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
+                onClick={(e) => e.stopPropagation()}
+              >
+                <img src={activeFrame.fullImage} alt={activeFrame.caption} />
+                <figcaption className="lightbox__bar">
+                  <div>
+                    <span className="gallery-frame__caption">
+                      {activeFrame.caption}
+                    </span>
+                    <span
+                      className="gallery-frame__room"
+                      style={{ marginLeft: '16px' }}
+                    >
+                      {activeFrame.room}
+                    </span>
+                  </div>
+                  <div className="lightbox__nav">
+                    <button
+                      type="button"
+                      className="lightbox__btn"
+                      onClick={prev}
+                    >
+                      ← PREV
+                    </button>
+                    <button
+                      type="button"
+                      className="lightbox__btn"
+                      onClick={next}
+                    >
+                      NEXT →
+                    </button>
+                  </div>
+                </figcaption>
+              </motion.figure>
+            </motion.div>
+          )}
+        </AnimatePresence>,
+        document.body
+      )}
     </main>
   );
 }
