@@ -21,11 +21,11 @@ export default function Footer() {
         <div>
           <h3 className="site-footer__col-label">VISIT</h3>
           <ul className="site-footer__list">
-            <li className="site-footer__text">Via dei Tribunali 32</li>
-            <li className="site-footer__text">80138 Napoli, Italia</li>
+            <li className="site-footer__text">Rruga Mustafa Matohiti 18</li>
+            <li className="site-footer__text">1001 Tirana, Shqipëri</li>
             <li>
               <a
-                href="https://maps.google.com/?q=Via+dei+Tribunali+32+Napoli"
+                href="https://maps.google.com/?q=Rruga+Mustafa+Matohiti+18+Tirana"
                 target="_blank"
                 rel="noreferrer"
                 className="site-footer__link site-footer__link--accent"
@@ -49,13 +49,13 @@ export default function Footer() {
           <h3 className="site-footer__col-label">CONTACT</h3>
           <ul className="site-footer__list">
             <li>
-              <a href="tel:+390810000000" className="site-footer__link">
-                +39 081 000 0000
+              <a href="tel:+35542200000" className="site-footer__link">
+                +355 4 220 0000
               </a>
             </li>
             <li>
-              <a href="mailto:ciao@impasto.it" className="site-footer__link">
-                ciao@impasto.it
+              <a href="mailto:ciao@brumi.al" className="site-footer__link">
+                ciao@brumi.al
               </a>
             </li>
             <li>
@@ -67,16 +67,17 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="site-footer__col-label">FOLLOW</h3>
+          <h3 className="site-footer__col-label">CRAFTED BY</h3>
           <ul className="site-footer__list">
+            <li className="site-footer__text">Digital experience</li>
             <li>
               <a
-                href="https://impasto-restaurant.framer.website/"
+                href="https://quolytech.com/"
                 target="_blank"
                 rel="noreferrer"
                 className="site-footer__link site-footer__link--accent"
               >
-                Portfolio ↗
+                Made by Quolytech ↗
               </a>
             </li>
           </ul>
@@ -84,11 +85,11 @@ export default function Footer() {
       </div>
 
       <p className="site-footer__wordmark" aria-hidden="true">
-        Impasto
+        Brumi
       </p>
 
       <div className="site-footer__bottom">
-        <span>© 2026 Impasto Pizzeria &amp; Trattoria</span>
+        <span>© 2026 Brumi Furrë Druri &amp; Trattoria</span>
         <nav className="site-footer__nav" aria-label="Footer navigation">
           <Link to="/menu">MENU</Link>
           <Link to="/story">STORY</Link>
@@ -97,7 +98,14 @@ export default function Footer() {
           <Link to="/reserve">RESERVE</Link>
           <Link to="/privacy">PRIVACY</Link>
         </nav>
-        <span>Fired at 485° since 1962</span>
+        <a
+          href="https://quolytech.com/"
+          target="_blank"
+          rel="noreferrer"
+          className="site-footer__credit"
+        >
+          Made by Quolytech ↗
+        </a>
       </div>
     </footer>
   );
