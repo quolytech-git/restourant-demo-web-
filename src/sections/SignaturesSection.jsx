@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion, useScroll, useSpring, useTransform } from 'framer-motion';
 import { MENU_ITEMS, SIGNATURE_SLUGS } from '../data/menuData';
 import PillButton from '../components/PillButton';
 import './SignaturesSection.css';
@@ -41,7 +41,13 @@ export default function SignaturesSection() {
     offset: ['start start', 'end end'],
   });
 
-  const x = useTransform(scrollYProgress, [0, 1], [0, -maxShift]);
+  const smoothProgress = useSpring(scrollYProgress, {
+    stiffness: 180,
+    damping: 32,
+    mass: 0.45,
+  });
+
+  const x = useTransform(smoothProgress, [0, 1], [0, -maxShift]);
 
   return (
     <section
