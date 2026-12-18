@@ -163,7 +163,6 @@
   position: fixed;
   right: 8vw;
   top: 50%;
-  transform: translateY(-50%) rotate(-3deg);
   width: min(320px, 26vw);
   aspect-ratio: 3 / 2;
   pointer-events: none;
@@ -171,6 +170,7 @@
   border: 1px solid var(--border-hairline);
   box-shadow: 0 28px 60px rgba(0, 0, 0, 0.72);
   overflow: hidden;
+  will-change: transform, opacity;
 }
 
 .menu-hover-preview img {

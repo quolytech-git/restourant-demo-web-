@@ -1,12 +1,19 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence, motion, useMotionValue, useSpring } from 'framer-motion';
 import { MENU_CATEGORIES, MENU_ITEMS } from '../data/menuData';
 import './MenuPage.css';
 
 export default function MenuPage() {
   const [activeCat, setActiveCat] = useState('rosse');
   const [hoveredDish, setHoveredDish] = useState(null);
+  const rawPreviewY = useMotionValue(0);
+  const previewY = useSpring(rawPreviewY, { stiffness: 220, damping: 28 });
+
+  const handleRowPointerMove = (e) => {
+    const offset = (e.clientY - window.innerHeight / 2) * 0.42;
+    rawPreviewY.set(Math.max(-140, Math.min(140, offset)));
+  };
 
   useEffect(() => {
     const sections = MENU_CATEGORIES.map((c) =>
@@ -106,7 +113,11 @@ export default function MenuPage() {
                     to={`/menu/${item.slug}`}
                     className="menu-row"
                     data-cursor="taste"
-                    onMouseEnter={() => setHoveredDish(item)}
+                    onMouseEnter={(e) => {
+                      handleRowPointerMove(e);
+                      setHoveredDish(item);
+                    }}
+                    onMouseMove={handleRowPointerMove}
                     onMouseLeave={() => setHoveredDish(null)}
                   >
                     <span className="menu-row__num">{item.number}</span>
@@ -129,6 +140,7 @@ export default function MenuPage() {
             key={hoveredDish.slug}
             className="menu-hover-preview"
             aria-hidden="true"
+            style={{ y: previewY, translateY: '-50%' }}
             initial={{ opacity: 0, scale: 0.9, rotate: -6 }}
             animate={{ opacity: 1, scale: 1, rotate: -3 }}
             exit={{ opacity: 0, scale: 0.92, rotate: -1 }}
