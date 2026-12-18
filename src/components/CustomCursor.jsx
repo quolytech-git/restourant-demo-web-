@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import { motion, useMotionValue, useSpring } from 'framer-motion';
 import './CustomCursor.css';
 
 export default function CustomCursor() {
+  const { pathname } = useLocation();
   const [visible, setVisible] = useState(false);
   const [mode, setMode] = useState('default'); // 'default' | 'interactive' | 'taste' | 'view'
 
@@ -10,6 +12,10 @@ export default function CustomCursor() {
   const rawY = useMotionValue(-100);
   const x = useSpring(rawX, { stiffness: 450, damping: 38, mass: 0.4 });
   const y = useSpring(rawY, { stiffness: 450, damping: 38, mass: 0.4 });
+
+  useEffect(() => {
+    setMode('default');
+  }, [pathname]);
 
   useEffect(() => {
     const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
@@ -65,8 +71,10 @@ export default function CustomCursor() {
       aria-hidden="true"
       className={`custom-cursor ${variantClass}`}
       style={{
-        left: x,
-        top: y,
+        x,
+        y,
+        translateX: '-50%',
+        translateY: '-50%',
         opacity: visible ? 1 : 0,
       }}
     >

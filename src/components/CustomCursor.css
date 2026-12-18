@@ -4,11 +4,11 @@
   left: 0;
   pointer-events: none;
   z-index: 9999;
-  transform: translate3d(-50%, -50%, 0);
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 999px;
+  will-change: transform;
   transition:
     width 0.28s var(--ease-editorial),
     height 0.28s var(--ease-editorial),
