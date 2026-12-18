@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { MENU_CATEGORIES, MENU_ITEMS } from '../data/menuData';
@@ -7,6 +7,32 @@ import './MenuPage.css';
 export default function MenuPage() {
   const [activeCat, setActiveCat] = useState('rosse');
   const [hoveredDish, setHoveredDish] = useState(null);
+
+  useEffect(() => {
+    const sections = MENU_CATEGORIES.map((c) =>
+      document.getElementById(c.id)
+    ).filter(Boolean);
+
+    if (!sections.length) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length > 0) {
+          setActiveCat(visible[0].target.id);
+        }
+      },
+      {
+        rootMargin: '-140px 0px -55% 0px',
+        threshold: 0,
+      }
+    );
+
+    sections.forEach((sec) => observer.observe(sec));
+    return () => observer.disconnect();
+  }, []);
 
   const scrollToCategory = (id) => {
     setActiveCat(id);
@@ -31,16 +57,26 @@ export default function MenuPage() {
       </header>
 
       <nav className="menu-tabs" aria-label="Menu categories">
-        {MENU_CATEGORIES.map((cat) => (
-          <button
-            key={cat.id}
-            type="button"
-            onClick={() => scrollToCategory(cat.id)}
-            className={`menu-tab ${activeCat === cat.id ? 'menu-tab--active' : ''}`}
-          >
-            {cat.title}
-          </button>
-        ))}
+        {MENU_CATEGORIES.map((cat) => {
+          const isActive = activeCat === cat.id;
+          return (
+            <button
+              key={cat.id}
+              type="button"
+              onClick={() => scrollToCategory(cat.id)}
+              className={`menu-tab ${isActive ? 'menu-tab--active' : ''}`}
+            >
+              <span>{cat.title}</span>
+              {isActive && (
+                <motion.span
+                  layoutId="menu-tab-underline"
+                  className="menu-tab__underline"
+                  transition={{ type: 'spring', stiffness: 380, damping: 34 }}
+                />
+              )}
+            </button>
+          );
+        })}
       </nav>
 
       <div className="menu-categories">

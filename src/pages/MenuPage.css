@@ -38,9 +38,10 @@
 }
 
 .menu-tab {
+  position: relative;
   background: transparent;
   border: none;
-  padding: 4px 0;
+  padding: 4px 0 8px;
   font-family: var(--font-sans);
   font-weight: 500;
   font-size: 12px;
@@ -54,6 +55,15 @@
 .menu-tab:hover,
 .menu-tab--active {
   color: var(--accent-amber);
+}
+
+.menu-tab__underline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--accent-amber);
 }
 
 .menu-categories {
