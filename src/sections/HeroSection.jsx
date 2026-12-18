@@ -147,7 +147,9 @@ export default function HeroSection() {
                 animate={{ opacity: 0.75, scale: 1 }}
                 transition={{ duration: 1.6, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
               >
-                <img src={ASSETS.flourDust} alt="" />
+                <div className="hero-float-dust">
+                  <img src={ASSETS.flourDust} alt="" />
+                </div>
               </motion.div>
 
               {/* Charred stone pedestal */}
@@ -209,7 +211,7 @@ export default function HeroSection() {
                 animate={{ opacity: 1, x: 0, y: 0 }}
                 transition={{ duration: 1.7, delay: 0.42, ease: [0.16, 1, 0.3, 1] }}
               >
-                <div className="hero-float-bob">
+                <div className="hero-float-bob--delayed">
                   <img src={ASSETS.cherryTomato} alt="" />
                 </div>
               </motion.div>
@@ -222,7 +224,7 @@ export default function HeroSection() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1.8, delay: 0.48, ease: [0.16, 1, 0.3, 1] }}
               >
-                <div className="hero-float-sway">
+                <div className="hero-float-sway--delayed">
                   <img src={ASSETS.basilBlur} alt="" />
                 </div>
               </motion.div>
@@ -230,7 +232,12 @@ export default function HeroSection() {
           </div>
         </div>
 
-        <div className="hero-bottom-bar">
+        <motion.div
+          className="hero-bottom-bar"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.72, ease: [0.16, 1, 0.3, 1] }}
+        >
           <motion.span style={{ opacity: scrollPromptOpacity }}>
             — SCROLL TO TASTE
           </motion.span>
@@ -240,7 +247,7 @@ export default function HeroSection() {
           <span className="hero-bottom-bar__right">
             RRUGA MUSTAFA MATOHITI 18, TIRANA
           </span>
-        </div>
+        </motion.div>
       </div>
     </header>
   );
