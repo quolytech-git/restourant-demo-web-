@@ -36,11 +36,15 @@
   border-top: 1px solid var(--border-hairline);
   padding: 36px 0 64px;
   min-height: 76vh;
+  box-shadow: 0 -24px 48px rgba(10, 7, 5, 0.72);
+}
+
+.method-card__inner {
   display: grid;
   grid-template-columns: 1fr 0.75fr 0.95fr;
   gap: 32px;
   align-items: start;
-  box-shadow: 0 -24px 48px rgba(10, 7, 5, 0.72);
+  will-change: opacity, transform;
 }
 
 .method-card__left {
@@ -118,8 +122,11 @@
 
 @media (max-width: 1024px) {
   .method-card {
-    grid-template-columns: 1fr 0.9fr;
     min-height: auto;
+  }
+
+  .method-card__inner {
+    grid-template-columns: 1fr 0.9fr;
   }
 
   .method-card__meta {
@@ -155,10 +162,15 @@
   .method-card {
     position: relative;
     top: auto !important;
-    grid-template-columns: 1fr;
-    gap: 20px;
     padding: 28px 0 12px;
     box-shadow: none;
+  }
+
+  .method-card__inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    opacity: 1 !important;
+    transform: none !important;
   }
 
   .method-card__numeral {
