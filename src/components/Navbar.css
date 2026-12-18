@@ -106,6 +106,16 @@
 .napoli-clock__dot--open {
   background: var(--status-open);
   box-shadow: 0 0 8px rgba(122, 168, 98, 0.55);
+  animation: pulseOpen 2.4s ease-in-out infinite;
+}
+
+@keyframes pulseOpen {
+  0%, 100% {
+    box-shadow: 0 0 6px rgba(122, 168, 98, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 12px rgba(122, 168, 98, 0.85);
+  }
 }
 
 .napoli-clock__dot--closed {
