@@ -114,11 +114,14 @@ export default function ReservePage() {
             </div>
           ) : (
             <form className="reserve-form" onSubmit={handleSubmit}>
-              <label className="reserve-field">
+              <label className="reserve-field" htmlFor="reserve-name">
                 <span className="reserve-field__label">NAME</span>
                 <input
+                  id="reserve-name"
+                  name="name"
                   type="text"
                   required
+                  autoComplete="name"
                   className="reserve-field__input"
                   placeholder="Arta Berisha"
                   value={form.name}
@@ -128,11 +131,14 @@ export default function ReservePage() {
                 />
               </label>
 
-              <label className="reserve-field">
+              <label className="reserve-field" htmlFor="reserve-email">
                 <span className="reserve-field__label">EMAIL</span>
                 <input
+                  id="reserve-email"
+                  name="email"
                   type="email"
                   required
+                  autoComplete="email"
                   className="reserve-field__input"
                   placeholder="you@domain.com"
                   value={form.email}
@@ -143,9 +149,11 @@ export default function ReservePage() {
               </label>
 
               <div className="reserve-form__row">
-                <label className="reserve-field">
+                <label className="reserve-field" htmlFor="reserve-date">
                   <span className="reserve-field__label">DATE</span>
                   <input
+                    id="reserve-date"
+                    name="date"
                     type="date"
                     required
                     className="reserve-field__input"
@@ -156,9 +164,11 @@ export default function ReservePage() {
                   />
                 </label>
 
-                <label className="reserve-field">
+                <label className="reserve-field" htmlFor="reserve-time">
                   <span className="reserve-field__label">TIME</span>
                   <select
+                    id="reserve-time"
+                    name="time"
                     className="reserve-field__input"
                     value={form.time}
                     onChange={(e) =>
@@ -175,9 +185,11 @@ export default function ReservePage() {
               </div>
 
               <div className="reserve-form__row">
-                <label className="reserve-field">
+                <label className="reserve-field" htmlFor="reserve-guests">
                   <span className="reserve-field__label">GUESTS</span>
                   <select
+                    id="reserve-guests"
+                    name="guests"
                     className="reserve-field__input"
                     value={form.guests}
                     onChange={(e) =>
@@ -192,10 +204,13 @@ export default function ReservePage() {
                   </select>
                 </label>
 
-                <label className="reserve-field">
+                <label className="reserve-field" htmlFor="reserve-phone">
                   <span className="reserve-field__label">PHONE</span>
                   <input
+                    id="reserve-phone"
+                    name="phone"
                     type="tel"
+                    autoComplete="tel"
                     className="reserve-field__input"
                     placeholder="+355 ..."
                     value={form.phone}
@@ -206,11 +221,13 @@ export default function ReservePage() {
                 </label>
               </div>
 
-              <label className="reserve-field">
+              <label className="reserve-field" htmlFor="reserve-notes">
                 <span className="reserve-field__label">
                   ANYTHING WE SHOULD KNOW?
                 </span>
                 <textarea
+                  id="reserve-notes"
+                  name="notes"
                   className="reserve-field__input reserve-field__textarea"
                   placeholder="Allergies, gluten-free dough, or asking for Table Seven..."
                   value={form.notes}
