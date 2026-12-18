@@ -26,7 +26,15 @@
   height: 6px;
   border-radius: 50%;
   flex-shrink: 0;
-  transition: background-color 0.3s var(--ease-framer);
+  transition: background-color 0.3s var(--ease-framer), transform 0.3s var(--ease-editorial);
+}
+
+.pill-btn:hover .pill-btn__dot {
+  transform: scale(1.25);
+}
+
+.pill-btn:active {
+  transform: scale(0.98);
 }
 
 .pill-btn--outline {
