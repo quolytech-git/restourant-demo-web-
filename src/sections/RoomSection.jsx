@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion, useScroll, useSpring, useTransform } from 'framer-motion';
 import { ASSETS } from '../data/assets';
 import PillButton from '../components/PillButton';
 import './RoomSection.css';
@@ -11,20 +11,31 @@ export default function RoomSection() {
     offset: ['start start', 'end end'],
   });
 
-  const portalWidth = useTransform(scrollYProgress, [0, 0.72], ['32vw', '100vw']);
-  const portalHeight = useTransform(scrollYProgress, [0, 0.72], ['68vh', '100vh']);
+  const smoothProgress = useSpring(scrollYProgress, {
+    stiffness: 150,
+    damping: 30,
+    mass: 0.5,
+  });
+
+  const portalWidth = useTransform(smoothProgress, [0, 0.72], ['32vw', '100vw']);
+  const portalHeight = useTransform(smoothProgress, [0, 0.72], ['68vh', '100vh']);
   const portalRadius = useTransform(
-    scrollYProgress,
+    smoothProgress,
     [0, 0.68],
     ['500px 500px 0px 0px', '0px 0px 0px 0px']
   );
-  const imgScale = useTransform(scrollYProgress, [0, 0.75], [1.14, 1]);
+  const portalBorderColor = useTransform(
+    smoothProgress,
+    [0, 0.65],
+    ['rgba(244, 233, 218, 0.18)', 'rgba(244, 233, 218, 0)']
+  );
+  const imgScale = useTransform(smoothProgress, [0, 0.75], [1.14, 1]);
 
-  const leftWordX = useTransform(scrollYProgress, [0, 0.65], [0, -280]);
-  const rightWordX = useTransform(scrollYProgress, [0, 0.65], [0, 280]);
-  const splitOpacity = useTransform(scrollYProgress, [0.15, 0.58], [1, 0]);
-  const bottomOpacity = useTransform(scrollYProgress, [0.45, 0.8], [0, 1]);
-  const bottomY = useTransform(scrollYProgress, [0.45, 0.8], [28, 0]);
+  const leftWordX = useTransform(smoothProgress, [0, 0.65], [0, -280]);
+  const rightWordX = useTransform(smoothProgress, [0, 0.65], [0, 280]);
+  const splitOpacity = useTransform(smoothProgress, [0.15, 0.58], [1, 0]);
+  const bottomOpacity = useTransform(smoothProgress, [0.45, 0.8], [0, 1]);
+  const bottomY = useTransform(smoothProgress, [0.45, 0.8], [28, 0]);
 
   return (
     <section ref={sectionRef} className="room-section" aria-label="The room">
@@ -35,6 +46,9 @@ export default function RoomSection() {
             width: portalWidth,
             height: portalHeight,
             borderRadius: portalRadius,
+            borderStyle: 'solid',
+            borderWidth: '1px',
+            borderColor: portalBorderColor,
           }}
         >
           <motion.img
